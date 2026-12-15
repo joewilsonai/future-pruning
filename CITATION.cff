@@ -5,10 +5,10 @@ type: report
 authors:
   - family-names: Wilson
     given-names: Joe
-version: "2.0.0"
+version: "2.1.0"
 date-released: 2026-12-15
 url: "https://github.com/joewilsonai/future-pruning"
-doi: 10.5281/zenodo.25222638
+doi: 10.5281/zenodo.25224570
 license: CC-BY-4.0
 keywords:
   - future pruning
@@ -19,15 +19,17 @@ keywords:
   - HD continuity
   - agent governance
   - personal AI
+  - Oski
 abstract: >-
   Future Pruning is a control layer for proactive personal agents. An agent plants
   decision points in its own future; when each arrives, it reopens the current record
   and authority and chooses to do it, change it, or let it go, recording the reason.
-  Version 2.0 (15 December 2026) adds mandatory silent live pre-checks, closed-loop
-  outcome scoring and nightly self-improving calibration behind constitutional gates,
-  proven cross-engine portability on an owner-held SQLite HD Continuity brain in Oski
-  (Google Antigravity + Gemini 4 Neon), host-enforced Sentinel authority, and a full
-  December 2026 prior-art and gap analysis.
+  Version 2.1 (15 December 2026) adds 62 days of live-production telemetry across
+  LunaOS (Claude) and Oski (Google Antigravity + Gemini 4 Neon): 875 planted moments,
+  813 resolved decisions (140 did, 135 changed, 538 let go [66.2%]), 93.5%
+  non-interrupting execution, and first field results for an empathy-aware check-in
+  arc (empathy_watch, inspired by Dr. Kim Starkey; 11 planted across 970 looks,
+  7 let go [63.6%]).
 preferred-citation:
   type: report
   title: "Future Pruning: A control layer for proactive personal agents"
@@ -36,8 +38,8 @@ preferred-citation:
       given-names: Joe
   year: 2026
   month: 12
-  version: "2.0.0"
-  doi: 10.5281/zenodo.25222638
+  version: "2.1.0"
+  doi: 10.5281/zenodo.25224570
   publisher:
     name: Zenodo
   url: "https://github.com/joewilsonai/future-pruning"
