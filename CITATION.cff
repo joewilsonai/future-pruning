@@ -5,10 +5,10 @@ type: report
 authors:
   - family-names: Wilson
     given-names: Joe
-version: "2.1.0"
-date-released: 2026-12-15
+version: "2.2.0"
+date-released: 2026-12-26
 url: "https://github.com/joewilsonai/future-pruning"
-doi: 10.5281/zenodo.25224570
+doi: 10.5281/zenodo.25660345
 license: CC-BY-4.0
 keywords:
   - future pruning
@@ -30,6 +30,13 @@ abstract: >-
   non-interrupting execution, and first field results for an empathy-aware check-in
   arc (empathy_watch, inspired by Dr. Kim Starkey; 11 planted across 970 looks,
   7 let go [63.6%]).
+  Version 2.2 (26 December 2026) corrects 2.1. A recount of the LunaOS ledger confirms
+  its 550 decisions and adds that 56 of them (10.2%) were late, that 19 of the 62 days
+  had no decision, and that a "done" label does not prove the act. It withdraws two
+  claims about the second runtime (that restraint transfers across engines, and that
+  closed-loop calibration outperforms static rules), because too many added rules had
+  cost that agent its judgment, and it reports what broke when the engine was attacked
+  on purpose.
 preferred-citation:
   type: report
   title: "Future Pruning: A control layer for proactive personal agents"
@@ -38,8 +45,8 @@ preferred-citation:
       given-names: Joe
   year: 2026
   month: 12
-  version: "2.1.0"
-  doi: 10.5281/zenodo.25224570
+  version: "2.2.0"
+  doi: 10.5281/zenodo.25660345
   publisher:
     name: Zenodo
   url: "https://github.com/joewilsonai/future-pruning"

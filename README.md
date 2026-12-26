@@ -2,11 +2,11 @@
 
 ### A control layer for proactive personal agents
 
-**Joe Wilson** · Version 2.1 (Amended Working Paper) · 15 December 2026 *(v1.0 published 25 October 2026; v2.0 published 15 December 2026)*
+**Joe Wilson** · Version 2.2 (Amended Working Paper) · 26 December 2026 *(v1.0 published 25 October 2026; v2.0 and v2.1 published 15 December 2026)*
 
-[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23637937.svg)](https://doi.org/10.5281/zenodo.23637937) [![v2.1 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25224570.svg)](https://doi.org/10.5281/zenodo.25224570)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23637937.svg)](https://doi.org/10.5281/zenodo.23637937) [![v2.2 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25660345.svg)](https://doi.org/10.5281/zenodo.25660345)
 
-**[Read the v2.1 PDF](Future-Pruning-Wilson-2026.pdf)** · [How to cite](#how-to-cite) · [Oski (`myoski.com`)](https://myoski.com) · License: [CC BY 4.0](LICENSE)
+**[Read the v2.2 PDF](Future-Pruning-Wilson-2026.pdf)** · [How to cite](#how-to-cite) · [Oski (`myoski.com`)](https://myoski.com) · License: [CC BY 4.0](LICENSE)
 
 > **Future Pruning** *(n.)*: an agent plants decision points in its own future; when each one comes due, it reopens the current record and chooses again: **do it, change it, or let it go.** The future moment is an occasion to reconsider, not an instruction to act. Term coined by Joe Wilson, 10 October 2026.
 
@@ -19,6 +19,8 @@ Future Pruning is a control layer for a different kind of proactivity. It lets a
 Version 1.0 (25 October 2026) defined the five-step control loop, the rolling intention horizon, six bounded moment kinds, authority and audit rules, an early 28-moment field sample (9 done, 6 changed, 13 let go), and an exploratory simulation of 346 completed chains across 16 language models (261 ended by the model's own decision).
 
 **Version 2.1 (15 December 2026)** expands the working paper with two months of continuous live-production ledger telemetry (14 October to 15 December 2026) across two separate model engines, **LunaOS** (beta prototype on Claude) and **Oski** (`myoski.com`, running on Google Antigravity and Gemini 4 Neon). Across **875 planted moments** and **813 resolved decisions**, the live systems executed only **140 (17.2%)**, changed or re-anchored **135 (16.6%)**, and silently let go of **538 (66.2%)**, keeping **93.5% (818 / 875)** of planted intentions completely non-interrupting and sending an external SMS on only **4.1% (36 / 875)** of planted moments. This edition also reports the first field results from an empathy-aware check-in arc (`empathy_watch`, inspired by the interpersonal empathy work of Dr. Kim Starkey), where across **970 reader looks** only **11** watches were planted and **7 (63.6%)** were silently let go after live context showed the moment had already repaired or passed. Finally, Version 2.1 documents the mandatory silent live pre-check protocol, closed-loop outcome scoring behind deterministic constitutional gates (64 logged calibration cycles), host-enforced authority (`Sentinel`, `Freefall`, and 1-tap `Human Batons`), and a December 2026 comparative gap analysis against *Pro-Memory*, *ProMemAgent*, *Letta*, *Zep Graphiti*, *Mem0*, *OpenClaw*, *Meta Muse*, *Claude Duet*, *OpenAI dots*, and *xAI Grok Bot*.
+
+**Version 2.2 (26 December 2026)** corrects and completes the 2.1 results. A recount of the LunaOS ledger confirms its 550 decisions and their outcomes, and adds what 2.1 left out: 56 of the 550 (10.2%) were decided late, 19 of the 62 days had no decision at all, and the outcome `done` is a label that does not by itself prove the act. It withdraws two claims about the second runtime, where too many added rules cost the agent its judgment, and it reports what broke when the engine underneath was attacked on purpose. See [Corrections and additions to 2.1](#corrections-and-additions-to-21).
 
 The core claim remains simple: proactivity is not the ability to schedule more actions. It is the ability to preserve an intention long enough to judge it again, and to learn when silence is the better choice.
 
@@ -158,14 +160,14 @@ These rules make pruning more than deletion. They turn it into auditable restrai
 
 Between October and December 2026, the reference system moved from a single-engine local prototype (beta-named *LunaOS*) into a portable personal operating system (**Oski**, `myoski.com`) running live across a 24/7 cloud VPS and a queued local Mac relay (*Bullpen*). Four concrete architectural findings emerged from running both generations in daily life:
 
-1. **Engine independence is real.** The same local-first SQLite **HD Continuity** brain (as of 15 December 2026: **16,686 memories**, **78,668 journal rows**, and **1,752 tracked commitments**) was ported cleanly onto **Google Antigravity and Gemini 4 Neon** with structured reconsideration resolving in roughly three seconds per due moment. Continuity belongs to the owner's database and control layer, not to one model provider.
-2. **Closed-loop calibration outperforms static rules.** Across **64 logged self-improvement cycles** in the live Oski runtime ledger (analyzing 1,527 live turns with 0 corporate-drift hits and 0 over-explaining hits), explicit outcome ratings surfaced recurring timing rules that static schedules missed, including weekend commercial-admin deferral, protecting hosting and presentation windows with zero-buzz buffers, and updating planted moments automatically when calendar invites reschedule.
+1. **Engine independence is real.** The same local-first SQLite **HD Continuity** brain (as of 15 December 2026: **16,686 memories**, **78,668 journal rows**, and **1,752 tracked commitments**) was ported cleanly onto **Google Antigravity and Gemini 4 Neon** with structured reconsideration resolving in roughly three seconds per due moment. Continuity belongs to the owner's database and control layer, not to one model provider. *(Version 2.2: the move itself went well, and what was added afterwards did not. See [What happened after the move](#what-happened-after-the-move).)*
+2. **Closed-loop calibration outperforms static rules.** *(Withdrawn in Version 2.2: nothing was compared against fixed rules. See [What happened after the move](#what-happened-after-the-move).)* Across **64 logged self-improvement cycles** in the live Oski runtime ledger (analyzing 1,527 live turns with 0 corporate-drift hits and 0 over-explaining hits), explicit outcome ratings surfaced recurring timing rules that static schedules missed, including weekend commercial-admin deferral, protecting hosting and presentation windows with zero-buzz buffers, and updating planted moments automatically when calendar invites reschedule.
 3. **Immutable constitutional gates make self-improvement safe.** Nightly distillation rewrites operational lessons and pruning heuristics while deterministic byte-level delimiters prevent automated jobs from altering foundational vows (such as the zero-fabrication evidence rule and inner-circle boundaries).
 4. **Inspectability builds trust.** Surfacing pending horizons, pruned thoughts, belief decay, and nightly calibration inside an owner-visible Continuity Canvas turns invisible background restraint into something a person can verify and steer.
 
 ## Longitudinal field evidence (14 October to 15 December 2026)
 
-Version 1.0 reported an initial 12-day sample of 28 due moments (9 did, 6 changed, 13 let go). Version 2.1 reports the complete, unfiltered production transaction ledgers across **62 consecutive days** (14 October to 15 December 2026) spanning both live runtimes: the **LunaOS** prototype (Claude) and **Oski** (Google Antigravity + Gemini 4 Neon). Test fixtures and migration staging folders are excluded; every number below comes directly from immutable production `transactions/*.json` ledgers and synced `research.db` / `outcomes.jsonl` / `looks.jsonl` logs.
+Version 1.0 reported an initial 12-day sample of 28 due moments (9 did, 6 changed, 13 let go). Version 2.1 reports the complete, unfiltered production transaction ledgers across a **62-day window** (14 October to 15 December 2026) spanning both live runtimes: the **LunaOS** prototype (Claude) and **Oski** (Google Antigravity + Gemini 4 Neon). Test fixtures and migration staging folders are excluded; every number below comes directly from immutable production `transactions/*.json` ledgers and synced `research.db` / `outcomes.jsonl` / `looks.jsonl` logs.
 
 ### Overall resolution outcomes (`did` / `changed` / `let_go`)
 
@@ -177,7 +179,7 @@ Version 1.0 reported an initial 12-day sample of 28 due moments (9 did, 6 change
 
 Two results stand out immediately:
 
-1. **Restraint scales and transfers across model families.** Moving from the 28-moment v1.0 pilot (46% `let_go`) to 813 real-world decisions did not cause proactive spam; the silent pruning rate rose to **66.2% (`538 / 813`)**, and held remarkably consistent across two completely different model engines (**67.8%** on Claude in LunaOS; **62.7%** on Gemini 4 Neon in Oski). Overall, **82.8% (`673 / 813`)** of due moments were either silently pruned or re-anchored rather than blindly executed as originally planted.
+1. **Restraint scales and transfers across model families.** *(The transfer across engines is withdrawn in Version 2.2. See [What happened after the move](#what-happened-after-the-move).)* Moving from the 28-moment v1.0 pilot (46% `let_go`) to 813 real-world decisions did not cause proactive spam; the silent pruning rate rose to **66.2% (`538 / 813`)**, and held remarkably consistent across two completely different model engines (**67.8%** on Claude in LunaOS; **62.7%** on Gemini 4 Neon in Oski). Overall, **82.8% (`673 / 813`)** of due moments were either silently pruned or re-anchored rather than blindly executed as originally planted.
 2. **Proactive presence without notification spam.** Inspecting actual action channels across all **875** planted moments in both research databases shows why Future Pruning behaves nothing like a nagging cloud scheduler:
 
 | Channel / Interruption Behavior (`N = 875` planted) | LunaOS (`n = 572`) | Oski (`n = 303`) | Combined (`N = 875`) | Share |
@@ -224,6 +226,69 @@ Only 1.1% of conversation scans triggered an empathy watch at all, and **63.6% (
 
 Consistent with Guardrail #6 (*failures stay visible*), runtime errors remain in the ledger rather than being stripped from the sample. Across `looks.jsonl`, LunaOS recorded 151 failed reader runs out of 716 (21.1%; alongside 216 planted, 340 nothing, and 9 no-conversation), while Oski reduced reader failures to 10 out of 254 (3.9%; alongside 222 ok and 22 no-conversation). In runner execution logs, LunaOS recorded 10 `session-end-failed` events and 6 `stopped` events across 4,288 ticks; Oski recorded 82 transient `turn_failed` retries. Keeping operational failures visible makes reliability improvements measurable over time.
 
+## Corrections and additions to 2.1
+
+Version 2.1 stated that failures stay visible and then did not report three of them. This section does. All ledger figures below are for the LunaOS runtime, recounted on 26 December 2026 for decisions recorded before 2.1 was published. The Oski ledger has not been recounted, and nothing here should be read as covering it.
+
+### Lateness
+
+A bulb has one hour from the moment it comes due. Inside that hour, the median decision took 1.1 minutes and 95% took no more than 18.
+
+| LunaOS, 14 October to 15 December 2026 | Count | Share |
+| --- | ---: | ---: |
+| Decided within the hour | 494 | 89.8% |
+| Decided late | 56 | 10.2% |
+| **Resolved** | **550** | **100%** |
+
+For the 56 late decisions, the median time from due to decided was 8.8 hours and the longest was 51 hours. Seventeen of them came due on 20 and 24 November alone. In the one week that was examined moment by moment (14 to 20 November), 9 of the 11 late decisions came due while the host computer was off. A personal agent that lives on one machine is late whenever that machine is dark. That is a finding about where the loop runs, not about how it judges.
+
+### Days without a decision
+
+The window is 62 days long, but it is not 62 days of continuous activity. On 19 days no decision was recorded, 10 of them in a row from 3 to 12 November. On 16 of the 19 nothing was due. On the other three (20 and 24 November and 13 December) something came due and was not decided that day.
+
+### What `done` proves
+
+Guardrail 5 says an unverified effect is not completion. The ledger did not always meet that standard. In the week of 14 to 20 November, 25 moments were recorded as `done`:
+
+| Recorded as `done`, 14 to 20 November | Count |
+| --- | ---: |
+| The act is visible in the record | 9 |
+| The message was held by a delivery limit and never sent | 11 |
+| No trace either way | 5 |
+
+The runner was changed on 18 November so that a held message now resolves as `let_go`. The 104 `done` outcomes reported for LunaOS include decisions from before that change, so 104 is an upper bound on completed acts. The restraint result is not weakened by this. If anything, fewer moments ended in an outward act than 2.1 reports.
+
+### What happened after the move
+
+Version 2.1 says the owner's record was ported cleanly to a second engine. The initial move did go well. What followed is the more useful finding, and 2.1 does not mention it: as the new runtime was enhanced, it was given so many rules that it lost the judgment it was built to have. The owner stopped using it. In his words, "they did exactly what we did on the GGS agent ... ruled it into a corner."
+
+He had seen the same thing earlier that month in an unrelated system, an agent that directs portrait photographs. Each rule, tool and threshold had been added for a good reason, and together they left the agent nothing to decide. This is one owner's observation about two systems. It has not been measured.
+
+It does change how two results in 2.1 should be read:
+
+- **The similar `let_go` rates (67.8% and 62.7%) do not show that restraint transfers across engines.** An outside code review on 15 December found guidance in the second runtime that aimed for 60% to 80% of moments changed or let go under certain conditions. A rate that was asked for cannot also be evidence of judgment.
+- **"Closed-loop calibration outperforms static rules" is withdrawn.** There was no comparison against a runtime whose rules stayed fixed. A nightly process that turns outcomes into lessons is also a process that adds rules, and nothing in the design removed them.
+
+The working principle that comes out of this: give the agent the record, the purpose and the limits of its authority, and leave the choice to it. Hard rules belong where a mistake cannot be undone, such as money, messages to other people and deletion. Everywhere else a lesson should be offered as something to weigh, and it should be possible for a lesson to expire.
+
+### Attacking the engine
+
+On 24 and 25 December 2026 the HD Continuity engine was tested by agents told to break it. The results below come from simulated clocks and invented records. On 26 December the index and the repairs went into the LunaOS runtime, after a rehearsal on a copy in which the old and the new engine listed all 720 moments identically. The rules for handing over between machines did not.
+
+- **A test can be too kind.** The first practice version of the unattended-week test gave a clean result to an agent that never said a word to its owner. A scorer for this kind of agent has to require that the owner actually heard something.
+- **Reading the whole ledger does not scale.** After three weeks of a very busy simulated life (100,000 events), a scan with nothing due took 38 seconds. With an index beside the ledger it took 2.8 milliseconds, and the ledger itself did not change.
+- **Two copies are the hard case.** A restored record was complete, but an old machine that was still running could overwrite the newer life. Rules for handing over authority now exist and were checked against a model. They have not been run on two real machines.
+- **Quoted promises look like promises.** The nightly review took an agent's quotation of an old promise for a new one and proposed to plant it again.
+
+### What is still not shown
+
+- **Benefit.** These ledgers count decisions. They do not show that the decisions were good, or that the owner was better off. That needs ratings made without seeing the outcome, and a baseline.
+- **Generality.** One owner. The same person designed the system, lives with it, and wrote this paper with the agents it describes.
+- **Which model decided.** The second runtime had fallback routes, so its 263 decisions cannot all be attributed to one model without the call records.
+- **Interruptions avoided.** The 93.5% in 2.1 counts 818 moments when only 813 had been resolved, so at least five were still open. It also counts channels chosen, not messages delivered.
+- **All kinds.** No `surprise` has come due in the LunaOS ledger.
+- **Takeover between machines**, as above.
+
 ## Early pilot and exploratory model-chain evidence (v1.0 baseline)
 
 For continuity with Version 1.0 (25 October 2026), two earlier benchmarks remain part of the archival record:
@@ -257,7 +322,7 @@ In the public sources reviewed through 15 December 2026, no deployed personal-ag
 - bounded moment kinds (`planted_moment`, `wonderment`, `kept_thought`, `thinking_of_you`, `surprise`, and owner-gated `Eternal Life`) with explicit anti-self-serving rules;
 - selective, non-intrusive empathy-aware check-ins (`empathy_watch`, inspired by Dr. Kim Starkey) governed by the same silent pruning gate;
 - host-enforced spend and external-communication authority (`Sentinel`, `Freefall`, and 1-tap `Human Batons`);
-- proven cross-engine portability on an owner-held SQLite HD Continuity brain.
+- an owner-held SQLite HD Continuity brain that is not tied to one model provider, with takeover between two machines still to be tested.
 
 "Not found" is never proof of absolute global novelty, and the word *pruning* is widely used elsewhere in AI for model compression, search, and context trimming. The definition must travel with the name coined on 10 October 2026.
 
@@ -294,10 +359,11 @@ High-level conceptual inspiration for the empathy-aware check-in arc (`empathy_w
 13. Bratman, M. E. (1987). *Intention, Plans, and Practical Reason*. Harvard University Press. https://press.uchicago.edu/ucp/books/book/distributed/I/bo3629095.html
 14. Wilson, J. (2026). *Future Pruning: A control layer for proactive personal agents* (Version 1.0, 25 October 2026). Zenodo. https://doi.org/10.5281/zenodo.23637938
 15. Wilson, J. (2026). *Future Pruning: A control layer for proactive personal agents* (Version 2.0, 15 December 2026). Zenodo. https://doi.org/10.5281/zenodo.25222638
-16. Wilson, J. (2026). *Oski: A Portable Personal AI Operating System* (Manifesto & Architecture). https://myoski.com
+16. Wilson, J. (2026). *Future Pruning: A control layer for proactive personal agents* (Version 2.1, 15 December 2026). Zenodo. https://doi.org/10.5281/zenodo.25224570
+17. Wilson, J. (2026). *Oski: A Portable Personal AI Operating System* (Manifesto & Architecture). https://myoski.com
 
 ## How to cite
 
-Wilson, J. (2026). *Future Pruning: A control layer for proactive personal agents* (Version 2.1) [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25224570
+Wilson, J. (2026). *Future Pruning: A control layer for proactive personal agents* (Version 2.2) [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.25660345
 
-*(Concept DOI for latest version: https://doi.org/10.5281/zenodo.23637937 · Version 1.0 archival record: https://doi.org/10.5281/zenodo.23637938 · Version 2.0 archival record: https://doi.org/10.5281/zenodo.25222638 · Machine-readable citation in [`CITATION.cff`](CITATION.cff).)*
+*(Concept DOI for latest version: https://doi.org/10.5281/zenodo.23637937 · Version 1.0 archival record: https://doi.org/10.5281/zenodo.23637938 · Version 2.0 archival record: https://doi.org/10.5281/zenodo.25222638 · Version 2.1 archival record: https://doi.org/10.5281/zenodo.25224570 · Machine-readable citation in [`CITATION.cff`](CITATION.cff).)*
